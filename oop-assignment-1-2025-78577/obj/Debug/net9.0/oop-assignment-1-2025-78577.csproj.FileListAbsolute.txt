@@ -1,0 +1,14 @@
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/bin/Debug/net9.0/oop-assignment-1-2025-78577
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/bin/Debug/net9.0/oop-assignment-1-2025-78577.deps.json
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/bin/Debug/net9.0/oop-assignment-1-2025-78577.runtimeconfig.json
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/bin/Debug/net9.0/oop-assignment-1-2025-78577.dll
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/bin/Debug/net9.0/oop-assignment-1-2025-78577.pdb
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/obj/Debug/net9.0/oop-assignment-1-2025-78577.GeneratedMSBuildEditorConfig.editorconfig
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/obj/Debug/net9.0/oop-assignment-1-2025-78577.AssemblyInfoInputs.cache
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/obj/Debug/net9.0/oop-assignment-1-2025-78577.AssemblyInfo.cs
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/obj/Debug/net9.0/oop-assignment-1-2025-78577.csproj.CoreCompileInputs.cache
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/obj/Debug/net9.0/oop-assignment-1-2025-78577.dll
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/obj/Debug/net9.0/refint/oop-assignment-1-2025-78577.dll
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/obj/Debug/net9.0/oop-assignment-1-2025-78577.pdb
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/obj/Debug/net9.0/oop-assignment-1-2025-78577.genruntimeconfig.cache
+/Users/naranbatnarka/RiderProjects/oop-assignment-1-2024-78577/oop-assignment-1-2025-78577/obj/Debug/net9.0/ref/oop-assignment-1-2025-78577.dll

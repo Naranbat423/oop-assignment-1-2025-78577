@@ -1,0 +1,9 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=23c3e094_002Dc71c_002D467d_002D9727_002D3c5eef08986f/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Borrow_WhenNotBorrowed_ShouldReturnTrueAndSetBorrowed" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::66BFFDE6-8248-4C7D-8114-C1B1992ED038::net9.0::oop_assignment_1_2025_78577_test.RentalCarTests.Borrow_WhenNotBorrowed_ShouldReturnTrueAndSetBorrowed&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::66BFFDE6-8248-4C7D-8114-C1B1992ED038::net9.0::oop_assignment_1_2025_78577_test.RentalCarTests.Borrow_WhenAlreadyBorrowed_ShouldReturnFalse&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::66BFFDE6-8248-4C7D-8114-C1B1992ED038::net9.0::oop_assignment_1_2025_78577_test.RentalCarTests.ReturnRental_ShouldSetBorrowedToFalse&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::66BFFDE6-8248-4C7D-8114-C1B1992ED038::net9.0::oop_assignment_1_2025_78577_test.RentalCarTests.ChangePrice_ShouldUpdatePrice&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
